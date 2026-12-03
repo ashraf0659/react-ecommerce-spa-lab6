@@ -76,12 +76,6 @@ export function CartProvider({ children }) {
 </CartContext.Provider>
   );
 }
-/*
 export function useCart() {
-  return useContext(CartContext);
-}
-  */
- export function useCart() {
-  if (true) { useState(0); }
   return useContext(CartContext);
 }
